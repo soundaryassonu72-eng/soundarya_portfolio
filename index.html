@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soundarya S | Future Software Engineer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Soundarya S, BCA student and aspiring Software Developer. Specializing in Web Development, Java, Python, and SQL.">
+  <meta name="keywords" content="Soundarya S, Portfolio, BCA Student, Software Developer, Web Developer, Bengaluru, India">
+  <meta name="author" content="Soundarya S">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Soundarya S | Future Software Engineer Portfolio">
+  <meta property="og:description" content="BCA Student & aspiring Software Developer. View skills, projects, education, and contact details.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;700;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Background Canvas for Particles -->
+  <canvas id="particle-canvas"></canvas>
+  
+  <!-- Glowing Background Orbs -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar-container">
+    <nav class="navbar" id="navbar">
+      <a href="#home" class="nav-logo">
+        <span class="logo-accent">&lt;</span>SOUNDARYA<span class="logo-accent"> /&gt;</span>
+      </a>
+      
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-content">
+        <div class="badge hero-badge">
+          <span class="pulse-dot"></span>
+          Ready for Internships
+        </div>
+        <h1 class="hero-title">Soundarya S</h1>
+        <h2 class="hero-tagline">
+          <span id="typed-text"></span><span class="typed-cursor">|</span>
+        </h2>
+        <p class="hero-intro">
+          I am a passionate Computer Science student currently pursuing my BCA. I enjoy building websites, solving programming problems, and continuously learning new technologies. My goal is to become a skilled Software Developer while exploring Web Development, Artificial Intelligence, Cybersecurity, and emerging technologies.
+        </p>
+        <div class="hero-buttons">
+          <a href="assets/Soundarya_S_Resume.pdf" download="Soundarya_S_Resume.pdf" class="btn btn-primary btn-glow">
+            <i data-lucide="download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <i data-lucide="mail"></i> Contact Me
+          </a>
+        </div>
+      </div>
+      
+      <!-- Interactive Code Snippet Box (Futuristic Aesthetic) -->
+      <div class="hero-visual">
+        <div class="code-box-glass">
+          <div class="code-box-header">
+            <div class="code-dot red"></div>
+            <div class="code-dot yellow"></div>
+            <div class="code-dot green"></div>
+            <span class="code-title">developer.js</span>
+          </div>
+          <div class="code-box-body">
+            <pre><code><span class="code-keyword">const</span> developer = {
+  name: <span class="code-string">"Soundarya S"</span>,
+  role: <span class="code-string">"Software Developer"</span>,
+  education: <span class="code-string">"BCA Student"</span>,
+  skills: [
+    <span class="code-string">"C++"</span>, <span class="code-string">"Java"</span>, <span class="code-string">"JavaScript"</span>, 
+    <span class="code-string">"Python"</span>, <span class="code-string">"SQL"</span>, <span class="code-string">"WebDev"</span>
+  ],
+  passion: <span class="code-string">"Building futuristic tech solutions"</span>,
+  attributes: [
+    <span class="code-string">"Quick learner"</span>, 
+    <span class="code-string">"Problem solver"</span>
+  ]
+};
+
+<span class="code-keyword">function</span> <span class="code-function">initFuture</span>() {
+  <span class="code-keyword">if</span> (developer.passion &amp;&amp; developer.skills) {
+    console.log(<span class="code-string">"Ready to make an impact!"</span>);
+  }
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section section-padding">
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Get to know the developer behind the code</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-main-card glass-card">
+          <div class="about-avatar-container">
+            <div class="avatar-glow"></div>
+            <div class="avatar-icon-box">
+              <i data-lucide="user" class="avatar-icon"></i>
+            </div>
+          </div>
+          <div class="about-main-text">
+            <h3>BCA Student & Tech Enthusiast</h3>
+            <p>
+              I am pursuing my Bachelor of Computer Applications (BCA) with a strong focus on software engineering principles and computer science fundamentals. My academic journey has equipped me with a solid foundation in programming languages, data structures, and databases.
+            </p>
+            <p>
+              I thrive on challenges and love turning complex problems into elegant digital solutions. I am actively looking to step into the professional world through software developer internships.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-attributes-grid">
+          <div class="attr-card glass-card">
+            <i data-lucide="code-2" class="attr-icon"></i>
+            <h4>Passionate Coding</h4>
+            <p>Writing clean, readable code and building creative applications is my passion.</p>
+          </div>
+          
+          <div class="attr-card glass-card">
+            <i data-lucide="zap" class="attr-icon"></i>
+            <h4>Quick Learner</h4>
+            <p>Eager to learn new tools, programming paradigms, and software architectures quickly.</p>
+          </div>
+
+          <div class="attr-card glass-card">
+            <i data-lucide="smile" class="attr-icon"></i>
+            <h4>Positive Attitude</h4>
+            <p>Approaching obstacles with optimism, looking at errors as opportunities to learn.</p>
+          </div>
+
+          <div class="attr-card glass-card">
+            <i data-lucide="award" class="attr-icon"></i>
+            <h4>Hardworking</h4>
+            <p>Dedicated to delivering quality results and putting in the necessary effort.</p>
+          </div>
+
+          <div class="attr-card glass-card">
+            <i data-lucide="wrench" class="attr-icon"></i>
+            <h4>Problem Solver</h4>
+            <p>Breaking down complex tasks step-by-step to implement logical resolutions.</p>
+          </div>
+
+          <div class="attr-card glass-card">
+            <i data-lucide="cpu" class="attr-icon"></i>
+            <h4>Tech Enthusiast</h4>
+            <p>Fascinated by emerging fields like AI, Web Development, and Cybersecurity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding">
+      <div class="section-header">
+        <h2 class="section-title">Skills</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">My technical core & capabilities</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Programming Languages -->
+        <div class="skill-category-card glass-card">
+          <div class="skill-category-header">
+            <i data-lucide="terminal" class="category-icon"></i>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>C</span>
+                <span>80%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="80%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>C++</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Java</span>
+                <span>80%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="80%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Python</span>
+                <span>75%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="75%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Web Development -->
+        <div class="skill-category-card glass-card">
+          <div class="skill-category-header">
+            <i data-lucide="globe" class="category-icon"></i>
+            <h3>Web Development</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML</span>
+                <span>90%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>CSS</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>JavaScript</span>
+                <span>80%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-category-card glass-card">
+          <div class="skill-category-header">
+            <i data-lucide="database" class="category-icon"></i>
+            <h3>Database</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>SQL</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>PL/SQL</span>
+                <span>75%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="75%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category-card glass-card">
+          <div class="skill-category-header">
+            <i data-lucide="sliders" class="category-icon"></i>
+            <h3>Tools</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>VS Code</span>
+                <span>90%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>MS Office</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skill-category-card glass-card soft-skills-card">
+          <div class="skill-category-header">
+            <i data-lucide="users" class="category-icon"></i>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Communication</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Time Management</span>
+                <span>80%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="80%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Teamwork</span>
+                <span>90%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Problem Solving</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Leadership</span>
+                <span>75%</span>
+              </div>
+              <div class="progress-bar-bg">
+                <div class="progress-bar-fill" data-progress="75%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section section-padding">
+      <div class="section-header">
+        <h2 class="section-title">Education</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">My academic history and learning path</p>
+      </div>
+
+      <div class="timeline-container">
+        <!-- Education Node 1 -->
+        <div class="timeline-item left scroll-reveal">
+          <div class="timeline-badge">
+            <i data-lucide="school"></i>
+          </div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-date">SSLC</span>
+            <h3>Government High School</h3>
+            <p class="location-tag">Bagalagunte, Bengaluru</p>
+            <p class="timeline-desc">
+              Completed secondary school certificate (SSLC) with a strong focus on science, mathematics, and foundational education.
+            </p>
+            <div class="glowing-corner"></div>
+          </div>
+        </div>
+
+        <!-- Education Node 2 -->
+        <div class="timeline-item right scroll-reveal">
+          <div class="timeline-badge">
+            <i data-lucide="book-open"></i>
+          </div>
+          <div class="timeline-card glass-card">
+            <span class="timeline-date">PUC (Pre-University Course)</span>
+            <h3>SHVNM Girls College</h3>
+            <p class="location-tag">Malleshwaram, Bengaluru</p>
+            <p class="timeline-desc">
+              Pursued pre-university course studies, solidifying academic concepts and choosing a technical/computer science trajectory.
+            </p>
+            <div class="glowing-corner"></div>
+          </div>
+        </div>
+
+        <!-- Education Node 3 -->
+        <div class="timeline-item left scroll-reveal">
+          <div class="timeline-badge">
+            <i data-lucide="graduation-cap"></i>
+          </div>
+          <div class="timeline-card glass-card active-timeline-card">
+            <span class="timeline-date">Currently Pursuing BCA</span>
+            <h3>Bachelor of Computer Applications</h3>
+            <p class="location-tag">Bengaluru, Karnataka</p>
+            <p class="timeline-desc">
+              Engaged in detailed study of software engineering, database management systems, programming paradigms (C++, Java, SQL), and core web design.
+            </p>
+            <div class="glowing-corner"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section section-padding">
+      <div class="section-header">
+        <h2 class="section-title">Experience</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Real-world practice and readiness</p>
+      </div>
+
+      <div class="experience-container">
+        <div class="experience-card glass-card">
+          <div class="internship-status-header">
+            <div class="badge status-badge-glow">
+              <span class="pulse-dot green-pulse"></span>
+              Available for Internship
+            </div>
+          </div>
+          <div class="experience-content">
+            <div class="exp-icon-box">
+              <i data-lucide="rocket" class="exp-icon"></i>
+            </div>
+            <div class="exp-text">
+              <h3>Looking for Internship Opportunities</h3>
+              <p class="exp-desc">
+                I am currently looking for software engineering and web development internship opportunities where I can apply my programming knowledge, improve my technical skills, and gain real-world software development experience in a professional engineering environment.
+              </p>
+              <div class="benefits-grid">
+                <div class="benefit-item">
+                  <i data-lucide="check" class="benefit-icon"></i>
+                  <span>Ready to join immediately</span>
+                </div>
+                <div class="benefit-item">
+                  <i data-lucide="check" class="benefit-icon"></i>
+                  <span>Strong programming foundations</span>
+                </div>
+                <div class="benefit-item">
+                  <i data-lucide="check" class="benefit-icon"></i>
+                  <span>Eager to collaborate and learn</span>
+                </div>
+              </div>
+              <div class="action-row">
+                <a href="#contact" class="btn btn-primary btn-glow">Hire Me as Intern</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+      <div class="section-header">
+        <h2 class="section-title">Projects</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Some of my development works & ideas</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project Card 1 -->
+        <div class="project-card glass-card">
+          <div class="project-img-wrapper">
+            <img src="assets/project-portfolio.jpg" alt="Portfolio Website screenshot" loading="lazy">
+            <div class="project-status-badge status-coming-soon">Coming Soon</div>
+          </div>
+          <div class="project-info">
+            <div class="project-tech-badges">
+              <span class="tech-badge">HTML</span>
+              <span class="tech-badge">CSS</span>
+              <span class="tech-badge">JavaScript</span>
+            </div>
+            <h3>Portfolio Website</h3>
+            <p>Personal responsive portfolio website built with modern aesthetic layouts to showcase my coding achievements and student goals.</p>
+            <div class="project-actions">
+              <button class="btn-icon-link" disabled aria-label="GitHub Repository (Disabled)">
+                <i data-lucide="github"></i> Repository
+              </button>
+              <button class="btn-icon-link" disabled aria-label="Live Demo Link (Disabled)">
+                <i data-lucide="external-link"></i> Live Demo
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="project-card glass-card">
+          <div class="project-img-wrapper">
+            <img src="assets/project-form.jpg" alt="Student Registration Form screenshot" loading="lazy">
+            <div class="project-status-badge status-completed">Completed</div>
+          </div>
+          <div class="project-info">
+            <div class="project-tech-badges">
+              <span class="tech-badge">HTML</span>
+              <span class="tech-badge">CSS</span>
+            </div>
+            <h3>Student Registration Form</h3>
+            <p>A fully responsive HTML/CSS registration web form built with modern layout grids and interactive client-side element feedback features.</p>
+            <div class="project-actions">
+              <button class="btn-icon-link" disabled aria-label="GitHub Repository (Disabled)">
+                <i data-lucide="github"></i> Repository
+              </button>
+              <button class="btn-icon-link" disabled aria-label="Live Demo Link (Disabled)">
+                <i data-lucide="external-link"></i> Live Demo
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="project-card glass-card">
+          <div class="project-img-wrapper">
+            <img src="assets/project-ai.jpg" alt="AI Information Website screenshot" loading="lazy">
+            <div class="project-status-badge status-completed">Completed</div>
+          </div>
+          <div class="project-info">
+            <div class="project-tech-badges">
+              <span class="tech-badge">HTML</span>
+              <span class="tech-badge">CSS</span>
+            </div>
+            <h3>AI Information Website</h3>
+            <p>An educational portal explaining the fundamentals of Artificial Intelligence, neural networks, machine learning, and future predictions.</p>
+            <div class="project-actions">
+              <button class="btn-icon-link" disabled aria-label="GitHub Repository (Disabled)">
+                <i data-lucide="github"></i> Repository
+              </button>
+              <button class="btn-icon-link" disabled aria-label="Live Demo Link (Disabled)">
+                <i data-lucide="external-link"></i> Live Demo
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 4 -->
+        <div class="project-card glass-card">
+          <div class="project-img-wrapper">
+            <img src="assets/project-future.jpg" alt="Future Projects screenshot" loading="lazy">
+            <div class="project-status-badge status-coming-soon">Coming Soon</div>
+          </div>
+          <div class="project-info">
+            <div class="project-tech-badges">
+              <span class="tech-badge">Upcoming</span>
+            </div>
+            <h3>Future Projects</h3>
+            <p>Exciting new coding projects coming soon. Currently brainstorming advanced tools utilizing Java, Python, and SQL databases.</p>
+            <div class="project-actions">
+              <button class="btn-icon-link" disabled aria-label="GitHub Repository (Disabled)">
+                <i data-lucide="github"></i> Repository
+              </button>
+              <button class="btn-icon-link" disabled aria-label="Live Demo Link (Disabled)">
+                <i data-lucide="external-link"></i> Live Demo
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements-section section-padding">
+      <div class="section-header">
+        <h2 class="section-title">Achievements</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Academic highlights and growth accomplishments</p>
+      </div>
+
+      <div class="achievements-grid">
+        <div class="achievement-card glass-card">
+          <div class="achievement-icon-box">
+            <i data-lucide="award"></i>
+          </div>
+          <h3>Certifications</h3>
+          <p class="achievement-status">Coming Soon</p>
+          <p>Technical credentials and certifications currently in progress to validate dev skills.</p>
+        </div>
+
+        <div class="achievement-card glass-card">
+          <div class="achievement-icon-box">
+            <i data-lucide="users"></i>
+          </div>
+          <h3>Workshops</h3>
+          <p class="achievement-status">Coming Soon</p>
+          <p>Hands-on collaborative sessions on programming systems, cloud stacks, and app pipelines.</p>
+        </div>
+
+        <div class="achievement-card glass-card">
+          <div class="achievement-icon-box">
+            <i data-lucide="code"></i>
+          </div>
+          <h3>Hackathons</h3>
+          <p class="achievement-status">Coming Soon</p>
+          <p>Coding sprints and software problem-solving contests to build microservices in teams.</p>
+        </div>
+
+        <div class="achievement-card glass-card">
+          <div class="achievement-icon-box">
+            <i data-lucide="calendar"></i>
+          </div>
+          <h3>Technical Events</h3>
+          <p class="achievement-status">Coming Soon</p>
+          <p>Inter-college tech symposiums, science exhibitions, and programming competitions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests" class="interests-section section-padding">
+      <div class="section-header">
+        <h2 class="section-title">Interests</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">What drives my motivation outside of coding</p>
+      </div>
+
+      <div class="interests-grid">
+        <div class="interest-card glass-card">
+          <div class="interest-icon-container">
+            <i data-lucide="book" class="interest-icon text-glow"></i>
+          </div>
+          <h3>Reading Books</h3>
+          <p>Expanding analytical reasoning and cognitive perspective through technical literature and educational books.</p>
+        </div>
+
+        <div class="interest-card glass-card">
+          <div class="interest-icon-container">
+            <i data-lucide="music" class="interest-icon text-glow"></i>
+          </div>
+          <h3>Listening to Music</h3>
+          <p>Relaxing the mind and enhancing concentration while brainstorming logical loops and coding designs.</p>
+        </div>
+
+        <div class="interest-card glass-card">
+          <div class="interest-icon-container">
+            <i data-lucide="lightbulb" class="interest-icon text-glow"></i>
+          </div>
+          <h3>Learning Tech</h3>
+          <p>Deep-diving into new technical frameworks, computing tools, and automation systems constantly.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Download Section -->
+    <section id="resume" class="resume-section section-padding">
+      <div class="resume-container glass-card">
+        <div class="resume-glowing-glow"></div>
+        <div class="resume-content">
+          <div class="resume-icon-box">
+            <i data-lucide="file-text" class="resume-icon"></i>
+          </div>
+          <h2>Interested in my profile?</h2>
+          <p>Take a copy of my detailed curriculum vitae to view complete education, skills, and potential assets for your team.</p>
+          <a href="assets/Soundarya_S_Resume.pdf" download="Soundarya_S_Resume.pdf" class="btn btn-primary btn-glow">
+            <i data-lucide="download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+      <div class="section-header">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">Get in touch for internships or queries</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Form -->
+        <div class="contact-form-container glass-card">
+          <h3>Send a Message</h3>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="input-group">
+              <label for="name">Name</label>
+              <div class="input-wrapper">
+                <i data-lucide="user" class="input-icon"></i>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+              </div>
+              <span class="error-msg" id="name-error">Please enter your name</span>
+            </div>
+
+            <div class="input-group">
+              <label for="email">Email</label>
+              <div class="input-wrapper">
+                <i data-lucide="mail" class="input-icon"></i>
+                <input type="email" id="email" name="email" placeholder="Your Email Address" required>
+              </div>
+              <span class="error-msg" id="email-error">Please enter a valid email address</span>
+            </div>
+
+            <div class="input-group">
+              <label for="subject">Subject</label>
+              <div class="input-wrapper">
+                <i data-lucide="file-question" class="input-icon"></i>
+                <input type="text" id="subject" name="subject" placeholder="Message Subject" required>
+              </div>
+              <span class="error-msg" id="subject-error">Please enter a subject</span>
+            </div>
+
+            <div class="input-group">
+              <label for="message">Message</label>
+              <div class="input-wrapper">
+                <i data-lucide="message-square" class="input-icon textarea-icon"></i>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message details..." required></textarea>
+              </div>
+              <span class="error-msg" id="message-error">Please write your message details</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-glow btn-submit">
+              <i data-lucide="send"></i> Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Info Details -->
+        <div class="contact-info-container">
+          <div class="info-card glass-card">
+            <div class="info-icon-box">
+              <i data-lucide="phone"></i>
+            </div>
+            <div class="info-details">
+              <h4>Phone Number</h4>
+              <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+            </div>
+          </div>
+
+          <div class="info-card glass-card">
+            <div class="info-icon-box">
+              <i data-lucide="mail"></i>
+            </div>
+            <div class="info-details">
+              <h4>Email Address</h4>
+              <p><a href="mailto:soundaryas@example.com">soundaryas@example.com</a></p>
+            </div>
+          </div>
+
+          <div class="info-card glass-card">
+            <div class="info-icon-box">
+              <i data-lucide="map-pin"></i>
+            </div>
+            <div class="info-details">
+              <h4>Location</h4>
+              <p>Bengaluru, Karnataka, India</p>
+            </div>
+          </div>
+
+          <!-- Futuristic mini hologram display box -->
+          <div class="hologram-display glass-card">
+            <div class="holo-grid"></div>
+            <div class="holo-signal"></div>
+            <div class="holo-content-text">
+              <div class="holo-line">SYSTEM ACTIVE</div>
+              <div class="holo-line dim">LOC: 12.9716° N, 77.5946° E</div>
+              <div class="holo-line dim">SECURE COMMS INITIATED</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-accent">&lt;</span>SOUNDARYA<span class="logo-accent"> /&gt;</span>
+      </div>
+      <p class="footer-msg">Thank You for Visiting my Digital Space</p>
+      <p class="footer-credit">Built with HTML5, CSS3, and JavaScript</p>
+      <p class="footer-copyright">&copy; 2026 Soundarya S. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="back-to-top" class="back-to-top" aria-label="Scroll back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- Form Success Toast Notification -->
+  <div class="toast" id="toast">
+    <div class="toast-content">
+      <i data-lucide="check-circle" class="toast-icon"></i>
+      <div class="toast-details">
+        <h4>Transmission Sent</h4>
+        <p>Your message has been secure-routed successfully.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Behavior File -->
+  <script src="script.js"></script>
+</body>
+</html>
